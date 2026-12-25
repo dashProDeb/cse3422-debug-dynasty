@@ -11,7 +11,7 @@ Every member writes code. Roles say who leads an area, not who does all of it.
 | Prottay Debnath       | @dashProDeb       | Team lead / Scrum master | fast adaptibility       | Distributed System        |
 | Epshita Solaiman Sara | @Epshita-Solaiman | Database Engineer        |                         |                           |
 | Sajib Biswas          | @Sajib-Biswas-07  | Backend lead             | Composed & adaptibility | REST API                  |
-| Md. Sadruddin Maruf   | @mdmaruf78        | Frontend lead            |                         |                           |
+| Md. Sadruddin Maruf   | @mdmaruf78        | Frontend lead            | Teamwork and           Collaboration                        | Flutter App Development                           |
 | Rafiur Rahman Rafi    | @RafiRahman35     |                          |                         |                           |
 
 ## Communication
